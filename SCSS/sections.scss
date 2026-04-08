@@ -1,0 +1,32 @@
+section {
+    padding: 60px 0;
+}
+
+#home {
+    background: url('../img/banner.jpg') no-repeat center;
+    background-size: cover;
+    color: $text-light;
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .btn {
+        background-color: $primary-color;
+        border: none;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}
+
+#servicos {
+    .card {
+        transition: 0.3s;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}

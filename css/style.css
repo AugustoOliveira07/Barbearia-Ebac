@@ -1,0 +1,42 @@
+.navbar {
+  background-color: #111 !important;
+}
+.navbar .navbar-brand {
+  color: #d4af37 !important;
+  font-weight: bold;
+}
+.navbar .nav-link {
+  color: #fff !important;
+}
+.navbar .nav-link:hover {
+  color: #d4af37 !important;
+}
+
+section {
+  padding: 60px 0;
+}
+
+#home {
+  background: url("../img/banner.jpg") no-repeat center;
+  background-size: cover;
+  color: #fff;
+}
+#home h1 {
+  font-size: 3rem;
+}
+#home .btn {
+  background-color: #d4af37;
+  border: none;
+}
+#home .btn:hover {
+  opacity: 0.8;
+}
+
+#servicos .card {
+  transition: 0.3s;
+}
+#servicos .card:hover {
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=style.css.map */

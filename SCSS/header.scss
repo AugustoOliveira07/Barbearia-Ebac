@@ -1,0 +1,16 @@
+.navbar {
+    background-color: $dark-color !important;
+
+    .navbar-brand {
+        color: $primary-color !important;
+        font-weight: bold;
+    }
+
+    .nav-link {
+        color: $text-light !important;
+
+        &:hover {
+            color: $primary-color !important;
+        }
+    }
+}
